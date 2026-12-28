@@ -1,4 +1,10 @@
-```
+<div align="center">
+<img src="./assets/kirokaze.gif" width="570" alt="desk scene, an afternoon repose"/>
+</div>
+
+<br/>
+
+```text
 SAM(1)                    Linux User's Manual                    SAM(1)
 
 NAME
@@ -49,3 +55,7 @@ AUTHOR
        Saqib A. Mhaishale
 
 SAM(1)                          2026                          SAM(1)
+```
+<div align="center">
+<img src="./assets/stuff.gif" width="700"/>
+</div>
