@@ -1,3 +1,4 @@
+```
 SAM(1)                    Linux User's Manual                    SAM(1)
 
 NAME
