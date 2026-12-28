@@ -27,10 +27,10 @@ ENVIRONMENT
        DISTRO      Fedora / Nobara (rotates)
 
 INTERESTS
-       Arthouse Cinema, Eastern folk horror, existentialism,
+       Arthouse cinema, Eastern folk horror, existentialism,
        history, archaeology, documentaries, internet horror,
-       conspiracy rabbit holes, fiction, reverse engineering, OSINT, etc..
-
+       conspiracy rabbit holes, fiction, reverse engineering,
+       OSINT.
 
 KNOWN ISSUES
        Switches stacks mid-project when something else looks
